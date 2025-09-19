@@ -1,0 +1,11 @@
+/home/thealmikey/IdeaProjects/zilla/runtime/binding-tls/src/test/java/io/aklivity/zilla/runtime/binding/tls/internal/TlsConfigurationTest.java
+/home/thealmikey/IdeaProjects/zilla/runtime/binding-tls/src/test/java/io/aklivity/zilla/runtime/binding/tls/internal/bench/TlsHandshakeBM.java
+/home/thealmikey/IdeaProjects/zilla/runtime/binding-tls/src/test/java/io/aklivity/zilla/runtime/binding/tls/internal/bench/TlsWorker.java
+/home/thealmikey/IdeaProjects/zilla/runtime/binding-tls/src/test/java/io/aklivity/zilla/runtime/binding/tls/internal/config/TlsConditionConfigAdapterTest.java
+/home/thealmikey/IdeaProjects/zilla/runtime/binding-tls/src/test/java/io/aklivity/zilla/runtime/binding/tls/internal/config/TlsOptionsConfigAdapterTest.java
+/home/thealmikey/IdeaProjects/zilla/runtime/binding-tls/src/test/java/io/aklivity/zilla/runtime/binding/tls/internal/streams/BridgeIT.java
+/home/thealmikey/IdeaProjects/zilla/runtime/binding-tls/src/test/java/io/aklivity/zilla/runtime/binding/tls/internal/streams/ClientFragmentedIT.java
+/home/thealmikey/IdeaProjects/zilla/runtime/binding-tls/src/test/java/io/aklivity/zilla/runtime/binding/tls/internal/streams/ClientIT.java
+/home/thealmikey/IdeaProjects/zilla/runtime/binding-tls/src/test/java/io/aklivity/zilla/runtime/binding/tls/internal/streams/ProxyIT.java
+/home/thealmikey/IdeaProjects/zilla/runtime/binding-tls/src/test/java/io/aklivity/zilla/runtime/binding/tls/internal/streams/ServerFragmentedIT.java
+/home/thealmikey/IdeaProjects/zilla/runtime/binding-tls/src/test/java/io/aklivity/zilla/runtime/binding/tls/internal/streams/ServerIT.java
